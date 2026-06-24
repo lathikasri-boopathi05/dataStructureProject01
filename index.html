@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Theatre Booking System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-film"></i>
+                <span>CinemaBook</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#movies" class="nav-link">Movies</a>
+                <a href="#theatres" class="nav-link">Theatres</a>
+                <a href="#bookings" class="nav-link">My Bookings</a>
+                <div class="nav-auth">
+                    <button class="btn-login">Login</button>
+                    <button class="btn-signup">Sign Up</button>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Welcome to CinemaBook</h1>
+            <p>Experience the magic of cinema with our state-of-the-art booking system</p>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for movies..." class="search-input" autocomplete="off">
+                <div class="search-dropdown" id="searchDropdown"></div>
+                <button class="btn-search"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Movies</p>
+                </div>
+                <div class="stat">
+                    <h3>20+</h3>
+                    <p>Theatres</p>
+                </div>
+                <div class="stat">
+                    <h3>1000+</h3>
+                    <p>Daily Bookings</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://via.placeholder.com/600x400/1a1a2e/ffffff?text=Movie+Theatre" alt="Movie Theatre">
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section id="movies" class="movies-section">
+        <div class="container">
+            <h2 class="section-title">Now Showing</h2>
+            <div class="filters">
+                <select class="filter-select">
+                    <option>All Genres</option>
+                    <option>Action</option>
+                    <option>Comedy</option>
+                    <option>Drama</option>
+                    <option>Horror</option>
+                    <option>Romance</option>
+                </select>
+                <select class="filter-select">
+                    <option>All Languages</option>
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Tamil</option>
+                    <option>Telugu</option>
+                </select>
+                <div class="sort-options">
+                    <button class="sort-btn active">Rating</button>
+                    <button class="sort-btn">Release Date</button>
+                    <button class="sort-btn">Popularity</button>
+                </div>
+            </div>
+            <div class="movies-grid">
+                <!-- Movie Card 1 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/e74c3c/ffffff?text=Action+Movie" alt="Action Movie">
+                        <div class="movie-rating">8.5</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Avengers: Endgame</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Action, Sci-Fi</span>
+                            <span class="duration">3h 2m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">10:00 AM</span>
+                            <span class="time-slot">2:30 PM</span>
+                            <span class="time-slot">7:00 PM</span>
+                            <span class="time-slot">10:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie Card 2 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/27ae60/ffffff?text=Comedy+Movie" alt="Comedy Movie">
+                        <div class="movie-rating">7.8</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>The Hangover</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Comedy</span>
+                            <span class="duration">1h 40m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">11:00 AM</span>
+                            <span class="time-slot">3:15 PM</span>
+                            <span class="time-slot">8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie Card 3 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/8e44ad/ffffff?text=Horror+Movie" alt="Horror Movie">
+                        <div class="movie-rating">9.1</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>The Conjuring</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Horror, Thriller</span>
+                            <span class="duration">1h 52m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">12:00 PM</span>
+                            <span class="time-slot">4:45 PM</span>
+                            <span class="time-slot">9:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie Card 4 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/e67e22/ffffff?text=Drama+Movie" alt="Drama Movie">
+                        <div class="movie-rating">8.9</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>The Shawshank Redemption</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Drama</span>
+                            <span class="duration">2h 22m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">1:30 PM</span>
+                            <span class="time-slot">6:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tamil Movie Card 5 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/1abc9c/ffffff?text=Vikram" alt="Vikram">
+                        <div class="movie-rating">8.8</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Vikram</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Action, Thriller</span>
+                            <span class="duration">2h 33m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">11:00 AM</span>
+                            <span class="time-slot">3:30 PM</span>
+                            <span class="time-slot">8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tamil Movie Card 6 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/8e44ad/ffffff?text=Jailer" alt="Jailer">
+                        <div class="movie-rating">9.2</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Jailer</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Action, Drama</span>
+                            <span class="duration">2h 48m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">12:15 PM</span>
+                            <span class="time-slot">4:45 PM</span>
+                            <span class="time-slot">9:15 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tamil Movie Card 7 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/d35400/ffffff?text=Leo" alt="Leo">
+                        <div class="movie-rating">8.6</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Leo</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Action, Crime</span>
+                            <span class="duration">2h 44m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">10:30 AM</span>
+                            <span class="time-slot">2:00 PM</span>
+                            <span class="time-slot">7:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tamil Movie Card 8 -->
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="https://via.placeholder.com/300x450/ff4500/ffffff?text=Kaathal" alt="Kaathal">
+                        <div class="movie-rating">8.4</div>
+                        <div class="movie-overlay">
+                            <button class="btn-book-now">Book Now</button>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Kaathal - The Core</h3>
+                        <div class="movie-meta">
+                            <span class="genre">Romance, Drama</span>
+                            <span class="duration">2h 26m</span>
+                        </div>
+                        <div class="show-times">
+                            <span class="time-slot">1:00 PM</span>
+                            <span class="time-slot">5:00 PM</span>
+                            <span class="time-slot">8:45 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Bookings Section -->
+    <section id="bookings" class="bookings-section">
+        <div class="container">
+            <h2 class="section-title">My Bookings</h2>
+            <div class="bookings-container">
+                <div class="bookings-list"></div>
+                <div class="no-bookings" style="display: none;">
+                    <div class="no-bookings-icon">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <h3>No Bookings Yet</h3>
+                    <p>You haven't booked any tickets yet. Start exploring movies and book your first show!</p>
+                    <a href="#movies" class="btn-primary">Browse Movies</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Results Modal -->
+    <div id="searchModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Recent Tamil Movies</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="search-results">
+                    <div class="movie-result" data-movie="vikram">
+                        <div class="movie-poster-small">
+                            <img src="https://via.placeholder.com/80x120/dc143c/ffffff?text=Vikram" alt="Vikram">
+                        </div>
+                        <div class="movie-info-small">
+                            <h4>Vikram</h4>
+                            <p>Action, Thriller | 2h 33m</p>
+                            <div class="movie-rating">★★★★☆ 8.8</div>
+                            <div class="show-times-small">
+                                <span class="time-slot-small">10:00 AM</span>
+                                <span class="time-slot-small">2:30 PM</span>
+                                <span class="time-slot-small">7:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-result" data-movie="jailer">
+                        <div class="movie-poster-small">
+                            <img src="https://via.placeholder.com/80x120/8b0000/ffffff?text=Jailer" alt="Jailer">
+                        </div>
+                        <div class="movie-info-small">
+                            <h4>Jailer</h4>
+                            <p>Action, Drama | 2h 48m</p>
+                            <div class="movie-rating">★★★★★ 9.2</div>
+                            <div class="show-times-small">
+                                <span class="time-slot-small">11:15 AM</span>
+                                <span class="time-slot-small">3:45 PM</span>
+                                <span class="time-slot-small">8:15 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-result" data-movie="leo">
+                        <div class="movie-poster-small">
+                            <img src="https://via.placeholder.com/80x120/b22222/ffffff?text=Leo" alt="Leo">
+                        </div>
+                        <div class="movie-info-small">
+                            <h4>Leo</h4>
+                            <p>Action, Crime | 2h 44m</p>
+                            <div class="movie-rating">★★★★☆ 8.6</div>
+                            <div class="show-times-small">
+                                <span class="time-slot-small">12:30 PM</span>
+                                <span class="time-slot-small">4:00 PM</span>
+                                <span class="time-slot-small">9:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-result" data-movie="kaathal">
+                        <div class="movie-poster-small">
+                            <img src="https://via.placeholder.com/80x120/ff4500/ffffff?text=Kaathal" alt="Kaathal">
+                        </div>
+                        <div class="movie-info-small">
+                            <h4>Kaathal - The Core</h4>
+                            <p>Romance, Drama | 2h 26m</p>
+                            <div class="movie-rating">★★★★☆ 8.4</div>
+                            <div class="show-times-small">
+                                <span class="time-slot-small">1:45 PM</span>
+                                <span class="time-slot-small">5:15 PM</span>
+                                <span class="time-slot-small">10:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-result" data-movie="ohi">
+                        <div class="movie-poster-small">
+                            <img src="https://via.placeholder.com/80x120/cd5c5c/ffffff?text=Ohi" alt="Oh My Dog">
+                        </div>
+                        <div class="movie-info-small">
+                            <h4>Oh My Dog</h4>
+                            <p>Comedy, Family | 2h 14m</p>
+                            <div class="movie-rating">★★★★☆ 8.1</div>
+                            <div class="show-times-small">
+                                <span class="time-slot-small">10:30 AM</span>
+                                <span class="time-slot-small">1:00 PM</span>
+                                <span class="time-slot-small">6:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- City Selection Modal -->
+    <div id="cityModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Select Your City</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="cities-grid">
+                    <div class="city-card" data-city="chennai">
+                        <div class="city-image">
+                            <img src="https://via.placeholder.com/200x120/3498db/ffffff?text=Chennai" alt="Chennai">
+                        </div>
+                        <div class="city-info">
+                            <h4>Chennai</h4>
+                            <p>15+ Theatres</p>
+                        </div>
+                    </div>
+                    <div class="city-card" data-city="bangalore">
+                        <div class="city-image">
+                            <img src="https://via.placeholder.com/200x120/27ae60/ffffff?text=Bangalore" alt="Bangalore">
+                        </div>
+                        <div class="city-info">
+                            <h4>Bangalore</h4>
+                            <p>12+ Theatres</p>
+                        </div>
+                    </div>
+                    <div class="city-card" data-city="mumbai">
+                        <div class="city-image">
+                            <img src="https://via.placeholder.com/200x120/e74c3c/ffffff?text=Mumbai" alt="Mumbai">
+                        </div>
+                        <div class="city-info">
+                            <h4>Mumbai</h4>
+                            <p>18+ Theatres</p>
+                        </div>
+                    </div>
+                    <div class="city-card" data-city="delhi">
+                        <div class="city-image">
+                            <img src="https://via.placeholder.com/200x120/9b59b6/ffffff?text=Delhi" alt="Delhi">
+                        </div>
+                        <div class="city-info">
+                            <h4>Delhi</h4>
+                            <p>14+ Theatres</p>
+                        </div>
+                    </div>
+                    <div class="city-card" data-city="hyderabad">
+                        <div class="city-image">
+                            <img src="https://via.placeholder.com/200x120/e67e22/ffffff?text=Hyderabad" alt="Hyderabad">
+                        </div>
+                        <div class="city-info">
+                            <h4>Hyderabad</h4>
+                            <p>10+ Theatres</p>
+                        </div>
+                    </div>
+                    <div class="city-card" data-city="pune">
+                        <div class="city-image">
+                            <img src="https://via.placeholder.com/200x120/1abc9c/ffffff?text=Pune" alt="Pune">
+                        </div>
+                        <div class="city-info">
+                            <h4>Pune</h4>
+                            <p>8+ Theatres</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Theatre Selection Modal -->
+    <div id="theatreModal" class="modal">
+        <div class="modal-content large-modal">
+            <div class="modal-header">
+                <h3>Theatres in <span id="selectedCity">Chennai</span></h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="theatres-list" id="theatresList">
+                    <!-- Theatres will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seat Selection Modal -->
+    <div id="seatModal" class="modal">
+        <div class="modal-content large-modal">
+            <div class="modal-header">
+                <h3>Select Seats for Avengers: Endgame</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+                <div class="theatre-screen">
+                    <div class="screen">SCREEN</div>
+                </div>
+                <div class="seating-layout">
+                    <div class="seat-row">
+                        <div class="row-label">A</div>
+                        <div class="seat available" data-seat="A1">1</div>
+                        <div class="seat available" data-seat="A2">2</div>
+                        <div class="seat available" data-seat="A3">3</div>
+                        <div class="seat available" data-seat="A4">4</div>
+                        <div class="seat available" data-seat="A5">5</div>
+                        <div class="seat booked" data-seat="A6">6</div>
+                        <div class="seat available" data-seat="A7">7</div>
+                        <div class="seat available" data-seat="A8">8</div>
+                        <div class="seat reserved" data-seat="A9">9</div>
+                        <div class="seat available" data-seat="A10">10</div>
+                    </div>
+                    <div class="seat-row">
+                        <div class="row-label">B</div>
+                        <div class="seat available" data-seat="B1">1</div>
+                        <div class="seat available" data-seat="B2">2</div>
+                        <div class="seat available" data-seat="B3">3</div>
+                        <div class="seat available" data-seat="B4">4</div>
+                        <div class="seat available" data-seat="B5">5</div>
+                        <div class="seat booked" data-seat="B6">6</div>
+                        <div class="seat available" data-seat="B7">7</div>
+                        <div class="seat available" data-seat="B8">8</div>
+                        <div class="seat available" data-seat="B9">9</div>
+                        <div class="seat available" data-seat="B10">10</div>
+                    </div>
+                    <div class="seat-row">
+                        <div class="seat premium" data-seat="C1">1</div>
+                        <div class="seat premium" data-seat="C2">2</div>
+                        <div class="seat premium" data-seat="C3">3</div>
+                        <div class="seat premium" data-seat="C4">4</div>
+                        <div class="seat premium" data-seat="C5">5</div>
+                        <div class="seat premium booked" data-seat="C6">6</div>
+                        <div class="seat premium" data-seat="C7">7</div>
+                        <div class="seat premium" data-seat="C8">8</div>
+                        <div class="seat premium" data-seat="C9">9</div>
+                        <div class="seat premium" data-seat="C10">10</div>
+                    </div>
+                    <div class="seat-row">
+                        <div class="row-label">D</div>
+                        <div class="seat vip" data-seat="D1">1</div>
+                        <div class="seat vip" data-seat="D2">2</div>
+                        <div class="seat vip" data-seat="D3">3</div>
+                        <div class="seat vip" data-seat="D4">4</div>
+                        <div class="seat vip" data-seat="D5">5</div>
+                        <div class="seat vip booked" data-seat="D6">6</div>
+                        <div class="seat vip" data-seat="D7">7</div>
+                        <div class="seat vip" data-seat="D8">8</div>
+                        <div class="seat vip" data-seat="D9">9</div>
+                        <div class="seat vip" data-seat="D10">10</div>
+                    </div>
+                </div>
+                <div class="seat-legend">
+                    <div class="legend-item">
+                        <div class="seat available"></div>
+                        <span>Available</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="seat selected"></div>
+                        <span>Selected</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="seat booked"></div>
+                        <span>Booked</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="seat reserved"></div>
+                        <span>Reserved</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="seat premium"></div>
+                        <span>Premium</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="seat vip"></div>
+                        <span>VIP</span>
+                    </div>
+                </div>
+                <div class="booking-summary">
+                    <h4>Booking Summary</h4>
+                    <div class="selected-seats">
+                        <p>Selected Seats: <span id="selectedSeats">None</span></p>
+                        <p>Total Amount: $<span id="totalAmount">0</span></p>
+                    </div>
+                    <div class="timer">
+                        <p>Time remaining: <span id="timer">05:00</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="backToSeats">Back to Seat Selection</button>
+                <button class="btn-primary" id="proceedToPayment">Proceed to Payment</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Payment Details</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="payment-summary">
+                    <h4>Order Summary</h4>
+                    <div class="order-details">
+                        <p><strong>Movie:</strong> <span class="order-value order-movie">Avengers: Endgame</span></p>
+                        <p><strong>Show Time:</strong> <span class="order-value order-time">7:00 PM</span></p>
+                        <p><strong>Seats:</strong> <span class="order-value order-seats">A1, A2, B3</span></p>
+                        <p><strong>Total Amount:</strong> $<span class="order-value order-amount">45.00</span></p>
+                    </div>
+                </div>
+                <div class="payment-methods">
+                    <h4>Payment Method</h4>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="card" checked>
+                            <i class="fas fa-credit-card"></i>
+                            <span>Credit/Debit Card</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="upi">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>UPI</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="wallet">
+                            <i class="fas fa-wallet"></i>
+                            <span>Digital Wallet</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="card-details" id="cardDetails">
+                    <div class="form-group">
+                        <label for="cardNumber">Card Number</label>
+                        <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiry">Expiry Date</label>
+                            <input type="text" id="expiry" placeholder="MM/YY">
+                        </div>
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cardName">Cardholder Name</label>
+                        <input type="text" id="cardName" placeholder="John Doe">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="paymentBack">Back</button>
+                <button class="btn-primary">Pay Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Modal -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Booking Confirmed!</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="confirmation-details">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h4>Thank you for your booking!</h4>
+                    <div class="booking-info">
+                        <p><strong>Booking ID:</strong> <span class="confirmation-value booking-id">BK2024001</span></p>
+                        <p><strong>Movie:</strong> <span class="confirmation-value movie">Avengers: Endgame</span></p>
+                        <p><strong>Show Time:</strong> <span class="confirmation-value show-time">7:00 PM, April 20, 2024</span></p>
+                        <p><strong>Seats:</strong> <span class="confirmation-value seats">A1, A2, B3</span></p>
+                        <p><strong>Theatre:</strong> <span class="confirmation-value theatre">Cinema City, Downtown</span></p>
+                        <p><strong>Total Paid:</strong> $<span class="confirmation-value total-paid">45.00</span></p>
+                    </div>
+                    <div class="qr-code">
+                        <img src="https://via.placeholder.com/150x150/000000/ffffff?text=QR+CODE" alt="QR Code">
+                        <p>Show this QR code at the theatre</p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary">Download Ticket</button>
+                <button class="btn-danger" id="cancelBooking">Cancel Booking</button>
+                <button class="btn-primary">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <section id="admin" class="admin-section">
+        <div class="container">
+            <h2 class="section-title">Admin Dashboard</h2>
+            <div class="admin-grid">
+                <div class="admin-sidebar">
+                    <div class="admin-menu">
+                        <a href="#dashboard" class="admin-menu-item active">
+                            <i class="fas fa-tachometer-alt"></i>
+                            Dashboard
+                        </a>
+                        <a href="#movies-admin" class="admin-menu-item">
+                            <i class="fas fa-film"></i>
+                            Manage Movies
+                        </a>
+                        <a href="#theatres-admin" class="admin-menu-item">
+                            <i class="fas fa-building"></i>
+                            Manage Theatres
+                        </a>
+                        <a href="#bookings-admin" class="admin-menu-item">
+                            <i class="fas fa-ticket-alt"></i>
+                            View Bookings
+                        </a>
+                        <a href="#reports" class="admin-menu-item">
+                            <i class="fas fa-chart-bar"></i>
+                            Reports
+                        </a>
+                    </div>
+                </div>
+                <div class="admin-content">
+                    <div class="dashboard-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>$12,450</h3>
+                                <p>Today's Revenue</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-ticket-alt"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>342</h3>
+                                <p>Tickets Sold</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>1,250</h3>
+                                <p>Active Users</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>15</h3>
+                                <p>Movies Showing</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="recent-bookings">
+                        <h3>Recent Bookings</h3>
+                        <div class="bookings-table">
+                            <div class="table-header">
+                                <div>Booking ID</div>
+                                <div>Customer</div>
+                                <div>Movie</div>
+                                <div>Seats</div>
+                                <div>Amount</div>
+                                <div>Status</div>
+                            </div>
+                            <div class="table-row">
+                                <div>BK2024001</div>
+                                <div>John Doe</div>
+                                <div>Avengers: Endgame</div>
+                                <div>A1, A2</div>
+                                <div>$30.00</div>
+                                <div><span class="status confirmed">Confirmed</span></div>
+                            </div>
+                            <div class="table-row">
+                                <div>BK2024002</div>
+                                <div>Jane Smith</div>
+                                <div>The Conjuring</div>
+                                <div>C5, C6</div>
+                                <div>$25.00</div>
+                                <div><span class="status pending">Pending</span></div>
+                            </div>
+                            <div class="table-row">
+                                <div>BK2024003</div>
+                                <div>Bob Johnson</div>
+                                <div>The Hangover</div>
+                                <div>B3</div>
+                                <div>$12.00</div>
+                                <div><span class="status cancelled">Cancelled</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="charts-container">
+                        <div class="chart-card">
+                            <h3>Revenue Trends</h3>
+                            <div class="chart-placeholder">
+                                <img src="https://via.placeholder.com/400x200/3498db/ffffff?text=Revenue+Chart" alt="Revenue Chart">
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Movie Popularity</h3>
+                            <div class="chart-placeholder">
+                                <img src="https://via.placeholder.com/400x200/e74c3c/ffffff?text=Popularity+Chart" alt="Popularity Chart">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CinemaBook</h4>
+                    <p>Your ultimate destination for movie tickets and entertainment.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#movies">Movies</a></li>
+                        <li><a href="#theatres">Theatres</a></li>
+                        <li><a href="#bookings">My Bookings</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> support@cinemabook.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Movie Street, Cinema City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CinemaBook. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
